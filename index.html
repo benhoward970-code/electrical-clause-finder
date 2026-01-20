@@ -267,17 +267,64 @@ a{ color: rgba(0,229,255,0.9); }
 </style>
 </head>
 <body>
+<div class="wrap">
+<div class="header">
+<div class="logo">🦑</div>
+<div>
 <h1>Electrical Standards Clause Finder</h1>
-<p class="sub">Ask a question. It will suggest relevant Standards + clauses and return a plain-English summary.</p>
-
-<div class="warn">
-<strong>Note:</strong> This tool provides guidance and clause references only. It does not replace a licensed electrician’s judgement or the official Standards text.
+<p class="sub">Ask a question → get likely clause references + a plain-English summary (no copyrighted clause text).</p>
+</div>
 </div>
 
-<textarea id="q" placeholder="E.g. What does the standard say about RCDs in residential circuits?"></textarea>
-<button id="btn">Find relevant clauses</button>
+<div class="grid">
+<div class="panel">
+<div class="inner">
+<div class="warn">
+<strong>Heads up:</strong> Guidance and clause references only. Always verify against the current official Standards and state/territory rules.
+</div>
 
-<div id="out"></div>
+<label for="q">Your question</label>
+<textarea id="q" placeholder="e.g. When are RCDs required for final subcircuits in a dwelling?"></textarea>
+
+<div class="row">
+<button id="btn">Find relevant clauses</button>
+<button class="ghost" id="demo">Try an example</button>
+</div>
+
+<div class="hint">Tip: include keywords like “RCD”, “MEN”, “earthing”, “bonding”, “cable size”, “installation”.</div>
+</div>
+</div>
+
+<div class="panel">
+<div class="inner">
+<h2 style="margin:0 0 10px;">Results</h2>
+<div id="out">
+<p class="sub" style="margin-top:0;">
+Your matches will appear here as <strong>Standard + clause</strong> with a short summary.
+</p>
+</div>
+</div>
+</div>
+</div>
+
+<p class="hint" style="margin-top:16px;">
+v0.1 • Squid theme • Built for quick clause lookups
+</p>
+</div>
+
+<script>
+// Optional: demo button
+document.addEventListener("DOMContentLoaded", () => {
+const demo = document.getElementById("demo");
+if (demo) {
+demo.addEventListener("click", () => {
+const q = document.getElementById("q");
+q.value = "What does AS/NZS 3000 say about RCD requirements in residential circuits?";
+document.getElementById("btn").click();
+});
+}
+});
+</script>
 
 <script src="app.js"></script>
 </body>
