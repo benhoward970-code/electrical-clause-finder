@@ -1,0 +1,16 @@
+[
+{
+"standard": "AS/NZS 3000",
+"clause": "2.6.3",
+"title": "RCD requirements (summary)",
+"keywords": ["rcd", "safety switch", "residential", "final subcircuits"],
+"summary": "Summarise when RCD protection is required and typical installation considerations. Check the official Standard for exact conditions/exemptions."
+},
+{
+"standard": "AS/NZS 3000",
+"clause": "5.3",
+"title": "Earthing arrangements (summary)",
+"keywords": ["earthing", "men", "bonding", "earth conductor"],
+"summary": "Summarise key requirements and considerations for earthing and bonding. Verify details against the current Standard."
+}
+]
