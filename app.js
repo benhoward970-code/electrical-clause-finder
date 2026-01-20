@@ -51,8 +51,10 @@ const c = r.clause;
 return `
 <div class="card">
 <div>
-<span class="badge">${c.standard}</span>
-<span class="badge">Clause ${c.clause}</span>
+<div class="badges">
+<span class="badge">📘 ${c.standard}</span>
+<span class="badge">§ ${c.clause}</span>
+</div>
 </div>
 <h3 style="margin:10px 0 6px;">${c.title || "Relevant clause"}</h3>
 <div>${c.summary || ""}</div>
